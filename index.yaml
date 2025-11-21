@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  macha:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-11-21T15:02:42.91268279Z"
+    description: A Helm chart for Kubernetes
+    digest: 52de510f347186331ec574b781bb0867231ef256f9a3d4f3919dbf42dc4e33a3
+    name: macha
+    type: application
+    urls:
+    - macha-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-11-21T15:02:42.911642181Z"
